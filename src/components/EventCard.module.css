@@ -1,0 +1,152 @@
+.premiumCardContainer {
+  perspective: 1000px;
+  width: 100%;
+  max-width: 420px;
+}
+
+.premiumCard {
+  position: relative;
+  background: #fff;
+  border: 1px solid rgba(212, 175, 55, 0.3);
+  padding: 5rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 15px 45px rgba(0, 0, 0, 0.05);
+  overflow: visible;
+  width: 100%;
+  margin: 0 auto;
+  border-radius: 4px;
+  transition: box-shadow 0.3s ease;
+  background-image: 
+    linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8)),
+    url('https://www.transparenttextures.com/patterns/cream-paper.png');
+}
+
+.premiumCard:hover {
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.1);
+}
+
+.cardPattern {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: url('/gold_motif.png');
+  background-size: 150px;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0.03;
+  mix-blend-mode: multiply;
+  pointer-events: none;
+}
+
+.cardCorner {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  opacity: 0.6;
+}
+
+.topL { top: 5px; left: 5px; }
+.topR { top: 5px; right: 5px; transform: scaleX(-1); }
+
+.cardHeader {
+  margin-bottom: 2.5rem;
+  width: 100%;
+  position: relative;
+}
+
+.sealWrapper {
+  position: absolute;
+  top: -90px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 5;
+  filter: drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+}
+
+.seal {
+  transform: rotate(-10deg);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  color: #1e293b;
+  margin-bottom: 0.75rem;
+  font-weight: 500;
+}
+
+.ornament {
+  width: 80px;
+  height: 2px;
+  background: linear-gradient(to right, transparent, #d4af37, transparent);
+  margin: 0 auto;
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 1.8rem;
+  width: 100%;
+  align-items: flex-start;
+  padding-left: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.infoRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.2rem;
+  font-family: var(--font-heading);
+  color: #475569;
+  font-size: 1rem;
+}
+
+.icon {
+  color: #d4af37;
+  margin-top: 0.1rem;
+  flex-shrink: 0;
+}
+
+.location {
+  text-align: left;
+}
+
+.venue {
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 0.25rem;
+}
+
+.address {
+  font-size: 0.9rem;
+  color: #64748b;
+  line-height: 1.4;
+}
+
+.cardFooter {
+  width: 100%;
+}
+
+.rsvpButton {
+  background: transparent;
+  border: 1px solid #d4af37;
+  color: #d4af37;
+  padding: 0.8rem 2rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-family: var(--font-heading);
+  border-radius: 2px;
+}
+
+.rsvpButton:hover {
+  background: #d4af37;
+  color: white;
+}
